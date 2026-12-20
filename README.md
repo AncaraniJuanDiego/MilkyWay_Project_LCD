@@ -9,4 +9,4 @@ This internship project will be dedicated to the study of the stars in our galax
 - part 2: Apply Machine learning to predict results based in regresion and classification models (¿Which features help us to predict the star's type?).
 
   
-- Part 3: Apply Deep Learning to train Neuronal networks abd realice predictions based in images recognition (¿Which pattern on the images does view to model for give a better results?)
+- Part 3: Apply Deep Learning to train Neuronal networks and realice predictions based in images recognition (¿Which pattern on the images does view to model for give a better results?)
